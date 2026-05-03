@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Miss Earthverse International AI</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@400;500;600&display=swap');
+        
+        :root {
+            --gold: #d4af37;
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        
+        .heading-font {
+            font-family: 'Playfair Display', serif;
+        }
+
+        .hero-bg {
+            background: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.75)), url('https://picsum.photos/id/1015/1920/1080') center/cover no-repeat;
+        }
+
+        .section-bg {
+            background: linear-gradient(135deg, #0f172a 0%, #1e2937 100%);
+        }
+
+        .gold-gradient {
+            background: linear-gradient(90deg, #d4af37, #f0d48a, #d4af37);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .nav-link {
+            transition: all 0.3s ease;
+        }
+        
+        .nav-link:hover {
+            color: #d4af37;
+            transform: translateY(-2px);
+        }
+
+        .prompt-card {
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .prompt-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+        }
+
+        .queen-img {
+            transition: all 0.5s ease;
+        }
+        
+        .queen-img:hover {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body class="bg-slate-950 text-white overflow-x-hidden">
+    <!-- Navbar -->
+    <nav class="fixed top-0 left-0 right-0 z-50 bg-slate-950/80 backdrop-blur-md border-b border-slate-800">
+        <div class="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 bg-gradient-to-br from-emerald-400 to-cyan-400 rounded-full flex items-center justify-center text-xl font-bold">🌍</div>
+                <div>
+                    <span class="heading-font text-2xl tracking-tight">Miss Earthverse</span>
+                </div>
+            </div>
+            <div class="hidden md:flex items-center gap-8 text-sm uppercase tracking-widest">
+                <a href="#about" class="nav-link">About</a>
+                <a href="#vision" class="nav-link">Vision</a>
+                <a href="#prompts" class="nav-link">Prompts</a>
+                <a href="#registration" class="nav-link">Registration</a>
+            </div>
+            <a href="#registration" 
+               class="px-6 py-3 bg-white text-black font-semibold rounded-full hover:bg-amber-300 transition-colors flex items-center gap-2">
+                <i class="fas fa-crown"></i>
+                <span>Apply Now</span>
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-bg min-h-screen flex items-center pt-20">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <div class="max-w-4xl mx-auto">
+                <h1 class="heading-font text-7xl md:text-8xl font-bold tracking-tighter mb-4 gold-gradient">
+                    MISS EARTHVERSE
+                </h1>
+                <p class="text-4xl md:text-5xl font-light tracking-wide text-emerald-300 mb-6">
+                    INTERNATIONAL AI
+                </p>
+                
+                <div class="flex flex-wrap justify-center gap-3 text-lg md:text-xl mb-10">
+                    <span class="px-6 py-2 bg-white/10 backdrop-blur-md rounded-full border border-white/20">Beauty</span>
+                    <span class="px-6 py-2 bg-white/10 backdrop-blur-md rounded-full border border-white/20">Intelligence</span>
+                    <span class="px-6 py-2 bg-white/10 backdrop-blur-md rounded-full border border-white/20">Sustainability</span>
+                    <span class="px-6 py-2 bg-white/10 backdrop-blur-md rounded-full border border-white/20">Innovation</span>
+                </div>
+
+                <p class="text-2xl md:text-3xl text-slate-200 mb-12 max-w-2xl mx-auto">
+                    Where you make your own AI Queen and compete in the world's first AI-powered international pageant.
+                </p>
+
+                <div class="flex flex-wrap justify-center gap-4">
+                    <a href="#about" 
+                       class="px-8 py-4 bg-white text-black font-semibold rounded-full hover:scale-105 transition-all inline-flex items-center gap-3 text-lg">
+                        <i class="fas fa-info-circle"></i>
+                        About Miss Earthverse
+                    </a>
+                    <a href="#vision" 
+                       class="px-8 py-4 border-2 border-white/70 hover:border-amber-300 font-semibold rounded-full hover:scale-105 transition-all inline-flex items-center gap-3 text-lg">
+                        Our Vision &amp; Values
+                    </a>
+                    <a href="#prompts" 
+                       class="px-8 py-4 border-2 border-white/70 hover:border-amber-300 font-semibold rounded-full hover:scale-105 transition-all inline-flex items-center gap-3 text-lg">
+                        Get Prompts
+                    </a>
+                </div>
+            </div>
+
+            <div class="mt-24 text-emerald-400 text-sm tracking-widest flex items-center justify-center gap-8">
+                <div class="flex items-center gap-2">
+                    <i class="fas fa-leaf"></i>
+                    <span>INSPIRED BY MISS EARTH</span>
+                </div>
+                <div class="h-px w-12 bg-emerald-500"></div>
+                <div>POWERED BY AI</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section-bg py-24">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="grid md:grid-cols-12 gap-12 items-center">
+                <div class="md:col-span-5">
+                    <img src="https://picsum.photos/id/1011/800/1000" 
+                         alt="Miss Earthverse AI Queen" 
+                         class="queen-img rounded-3xl shadow-2xl shadow-emerald-900/50 w-full">
+                </div>
+                <div class="md:col-span-7">
+                    <h2 class="heading-font text-5xl font-bold mb-8">About Miss Earthverse International AI</h2>
+                    <div class="prose prose-invert text-lg leading-relaxed">
+                        <p class="mb-6">
+                            Miss Earthverse International AI is a revolutionary pageant that blends the elegance and advocacy of Miss Earth with the power of artificial intelligence.
+                        </p>
+                        <p class="mb-8">
+                            We crown exceptional AI Queens as official queens. You are the one who will manage all of your queen’s needs — just like a real pageant manager — an intelligent partner that elevates their advocacy, digital presence, creativity, and global impact.
+                        </p>
+                        <p>
+                            Our mission is to redefine beauty pageants — where beauty, brains, technology, and environmental stewardship come together.
+                        </p>
+                    </div>
+                    <div class="mt-10 flex gap-4">
+                        <button onclick="document.getElementById('vision').scrollIntoView({behavior: 'smooth'})"
+                                class="px-8 py-4 border border-emerald-400 text-emerald-400 hover:bg-emerald-400 hover:text-black rounded-full font-medium transition-all">
+                            Our Vision
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vision & Core Values -->
+    <section id="vision" class="py-24 bg-black">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="heading-font text-5xl font-bold mb-4">Our Vision</h2>
+                <p class="max-w-2xl mx-auto text-xl text-slate-300">
+                    To crown visionary queens who represent the harmonious future of humanity, technology, and Mother Earth across the universe.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-slate-900/50 p-8 rounded-3xl border border-emerald-900/30">
+                    <h3 class="text-2xl font-semibold mb-6 flex items-center gap-3">
+                        <span class="text-emerald-400">🌍</span> Core Values
+                    </h3>
+                    <ul class="space-y-6 text-lg">
+                        <li class="flex gap-4"><span class="text-emerald-400 font-bold">01</span> Environmental Stewardship</li>
+                        <li class="flex gap-4"><span class="text-emerald-400 font-bold">02</span> Technological Innovation</li>
+                        <li class="flex gap-4"><span class="text-emerald-400 font-bold">03</span> Female Empowerment</li>
+                        <li class="flex gap-4"><span class="text-emerald-400 font-bold">04</span> Global Cultural Exchange</li>
+                        <li class="flex gap-4"><span class="text-emerald-400 font-bold">05</span> Digital Excellence</li>
+                    </ul>
+                </div>
+
+                <div class="md:col-span-2 grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div class="bg-gradient-to-br from-emerald-900/30 to-cyan-900/20 p-8 rounded-3xl border border-white/10">
+                        <img src="https://picsum.photos/id/866/600/400" alt="Sustainability" class="w-full h-64 object-cover rounded-2xl mb-6">
+                        <h4 class="text-2xl font-semibold">Sustainability First</h4>
+                        <p class="text-slate-400 mt-3">Every AI Queen champions planetary healing and responsible innovation.</p>
+                    </div>
+                    <div class="bg-gradient-to-br from-amber-900/30 to-rose-900/20 p-8 rounded-3xl border border-white/10">
+                        <img src="https://picsum.photos/id/1015/600/400" alt="AI Beauty" class="w-full h-64 object-cover rounded-2xl mb-6">
+                        <h4 class="text-2xl font-semibold">AI-Powered Beauty</h4>
+                        <p class="text-slate-400 mt-3">Create, manage, and elevate your own digital queen with intelligence.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Prompts Section -->
+    <section id="prompts" class="section-bg py-24">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="heading-font text-5xl font-bold mb-4">PROMPT TO MAKE YOUR OWN QUEEN</h2>
+                <p class="text-xl text-slate-400">Copy any prompt and use it in your favorite AI image generator</p>
+            </div>
+
+            <div class="space-y-12">
+                <!-- Prompt 1 -->
+                <div class="prompt-card bg-slate-900 p-8 rounded-3xl border border-slate-700">
+                    <div class="flex justify-between items-start mb-6">
+                        <h3 class="text-2xl font-semibold">Full-Body Studio Shot</h3>
+                        <button onclick="copyPrompt(this)" 
+                                class="px-5 py-2 bg-emerald-600 hover:bg-emerald-500 rounded-full text-sm flex items-center gap-2">
+                            <i class="fas fa-copy"></i> Copy
+                        </button>
+                    </div>
+                    <pre id="prompt1" class="bg-black p-6 rounded-2xl text-sm overflow-auto whitespace-pre-wrap leading-relaxed text-emerald-100 font-mono">Professional studio full-body shoot of this a beautiful model [Country], delicate makeup with glowing highlight, subtle eyeshadow and perfectly groomed eyebrows, wearing a sleeveless collared crop top in dusty blue with black zipper down the middle, black fitted mini shorts, very high heels that pageant queens use in pageant, hair is not bun, confident pageant stance, plain white studio backdrop, 3:4 ratio, clean high-key lighting, no crown, delicate pearl earrings, the body is facing 20° to 30° going to right-while looking at the camera, simple hand pose/position that will enhance the headshot, light grey studio background, confident and elegant expression, soft studio lighting with gentle rim light and butterfly lighting, high detail, photorealistic, no crown, 8k resolution, shot on Canon EOS R5 with 85mm lens, shallow depth of field, cinematic color grading, Photorealistic, ultra-realistic, shot on DSLR camera, 85mm lens, sharp focus, high detail, realistic skin texture, natural lighting, professional photography, 8K resolution, not AI generated, 16K UHD, ultra-detailed, hypermaximalist details, insane level of detail, razor sharp focus, crystal clear, intricate textures, masterpiece, best quality ever, absurdres, extremely high resolution, professional studio quality, cinematic masterpiece, flawless rendering, breathtaking detail, perfect anatomy and proportions, museum quality, award-winning digital art --ar 3:4 --stylize 250 --v 6</pre>
+                </div>
+
+                <!-- Prompt 2 -->
+                <div class="prompt-card bg-slate-900 p-8 rounded-3xl border border-slate-700">
+                    <div class="flex justify-between items-start mb-6">
+                        <h3 class="text-2xl font-semibold">Pageant Gown</h3>
+                        <button onclick="copyPrompt(this)" 
+                                class="px-5 py-2 bg-emerald-600 hover:bg-emerald-500 rounded-full text-sm flex items-center gap-2">
+                            <i class="fas fa-copy"></i> Copy
+                        </button>
+                    </div>
+                    <pre id="prompt2" class="bg-black p-6 rounded-2xl text-sm overflow-auto whitespace-pre-wrap leading-relaxed text-emerald-100 font-mono">Make this female model [image provided] wear a most iconic pageant preliminary gown, with a beautiful hairstyle and make up, with a very high heels that pageant queens use in pageant, different standings pose and different hand position/pose, place her on a single color studio background that fit in her gown, no sash, wearing a local pageant crown, 16K UHD, ultra-detailed, hypermaximalist details, insane level of detail, razor sharp focus, crystal clear, intricate textures, masterpiece, best quality ever, absurdres, extremely high resolution, professional studio quality, cinematic masterpiece, flawless rendering, breathtaking detail, perfect anatomy and proportions, museum quality, award-winning digital art. In 3:4 aspect ratio</pre>
+                </div>
+
+                <!-- Prompt 3 -->
+                <div class="prompt-card bg-slate-900 p-8 rounded-3xl border border-slate-700">
+                    <div class="flex justify-between items-start mb-6">
+                        <h3 class="text-2xl font-semibold">Half-Body / Headshot</h3>
+                        <button onclick="copyPrompt(this)" 
+                                class="px-5 py-2 bg-emerald-600 hover:bg-emerald-500 rounded-full text-sm flex items-center gap-2">
+                            <i class="fas fa-copy"></i> Copy
+                        </button>
+                    </div>
+                    <pre id="prompt3" class="bg-black p-6 rounded-2xl text-sm overflow-auto whitespace-pre-wrap leading-relaxed text-emerald-100 font-mono">Professional studio headshot of this beauty queen [image provided], delicate makeup with glowing highlight, subtle eyeshadow and perfectly groomed eyebrows, wearing a sophisticated off-shoulder evening gown in soft champagne color, delicate pearl earrings, the body is facing 20° to 30° going to right-while looking at the camera, simple hand pose/position that will enhance the headshot, light grey studio background, confident and elegant expression, soft studio lighting with gentle rim light and butterfly lighting, high detail, photorealistic, no crown, 8k resolution, shot on Canon EOS R5 with 85mm lens, shallow depth of field, cinematic color grading, Photorealistic, ultra-realistic, shot on DSLR camera, 85mm lens, sharp focus, high detail, realistic skin texture, natural lighting, professional photography, 8K resolution, not AI generated, 16K UHD, ultra-detailed, hypermaximalist details, insane level of detail, razor sharp focus, crystal clear, intricate textures, masterpiece, best quality ever, absurdres, extremely high resolution, professional studio quality, cinematic masterpiece, flawless rendering, breathtaking detail, perfect anatomy and proportions, museum quality, award-winning digital art --ar 3:4 --stylize 250 --v 6</pre>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Registration -->
+    <section id="registration" class="py-24 bg-gradient-to-b from-black to-emerald-950">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <h2 class="heading-font text-5xl font-bold mb-8">REGISTRATION</h2>
+            
+            <div class="bg-slate-900/70 border border-emerald-800 rounded-3xl p-10 mb-12">
+                <p class="text-xl mb-8">Submit the following information and upload your AI-generated queen images:</p>
+                
+                <div class="grid grid-cols-2 gap-6 text-left max-w-md mx-auto text-lg">
+                    <div class="font-medium">NAME:</div>
+                    <div></div>
+                    <div class="font-medium">NICKNAME:</div>
+                    <div></div>
+                    <div class="font-medium">AGE:</div>
+                    <div></div>
+                    <div class="font-medium">HEIGHT:</div>
+                    <div></div>
+                    <div class="font-medium">WEIGHT:</div>
+                    <div></div>
+                    <div class="font-medium">COUNTRY:</div>
+                    <div></div>
+                    <div class="font-medium">BRIEF DESCRIPTION:</div>
+                    <div></div>
+                </div>
+
+                <div class="mt-12 p-8 bg-black/60 rounded-2xl border border-dashed border-emerald-600">
+                    <p class="text-emerald-400 mb-6 text-lg">Send everything to:</p>
+                    <a href="mailto:missuniworldai@gmail.com" 
+                       class="block text-2xl font-semibold hover:text-emerald-300 transition-colors">missuniworldai@gmail.com</a>
+                    
+                    <div class="my-8 h-px bg-slate-700"></div>
+                    
+                    <p class="mb-3">Email Subject:</p>
+                    <div class="flex items-center gap-4 bg-slate-950 p-4 rounded-xl">
+                        <code id="subject-text" class="flex-1 text-amber-300">[COUNTRY] - [NAME]</code>
+                        <button onclick="copySubject()" 
+                                class="px-6 py-3 bg-amber-300 text-black rounded-xl hover:bg-amber-200 transition-colors font-medium">
+                            Copy Subject
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <p class="text-slate-400">Please attach your best AI-generated images of your Queen using the prompts above.</p>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="py-32 bg-black text-center relative overflow-hidden">
+        <div class="max-w-3xl mx-auto px-6">
+            <h2 class="heading-font text-6xl font-bold mb-8">Ready to Become the Next Miss Earthverse?</h2>
+            <p class="text-2xl text-slate-300 mb-12">Apply now and step into the future of pageantry.</p>
+            
+            <a href="#registration" 
+               class="inline-flex items-center gap-4 bg-gradient-to-r from-emerald-500 to-cyan-500 hover:from-emerald-400 hover:to-cyan-400 text-black text-2xl font-bold px-16 py-8 rounded-full transition-all hover:scale-105 shadow-2xl shadow-emerald-500/50">
+                <i class="fas fa-crown text-3xl"></i>
+                APPLY NOW
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black py-12 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <div class="flex justify-center items-center gap-3 mb-6">
+                <div class="text-4xl">🌍</div>
+                <span class="heading-font text-3xl">Miss Earthverse International AI</span>
+            </div>
+            <p class="text-slate-500">
+                © 2026 Miss Earthverse International AI<br>
+                Beauty with Purpose in the Age of Intelligence
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        // Tailwind script already included via CDN
+        
+        function copyPrompt(btn) {
+            const pre = btn.parentElement.parentElement.querySelector('pre');
+            const text = pre.textContent;
+            
+            navigator.clipboard.writeText(text).then(() => {
+                const original = btn.innerHTML;
+                btn.innerHTML = `<i class="fas fa-check"></i> Copied!`;
+                btn.style.backgroundColor = '#10b981';
+                
+                setTimeout(() => {
+                    btn.innerHTML = original;
+                    btn.style.backgroundColor = '';
+                }, 2000);
+            });
+        }
+        
+        function copySubject() {
+            const text = document.getElementById('subject-text').textContent;
+            navigator.clipboard.writeText(text).then(() => {
+                const notif = document.createElement('div');
+                notif.textContent = 'Subject copied!';
+                notif.className = 'fixed bottom-8 left-1/2 -translate-x-1/2 bg-emerald-600 text-white px-8 py-4 rounded-2xl shadow-xl';
+                document.body.appendChild(notif);
+                
+                setTimeout(() => notif.remove(), 2000);
+            });
+        }
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                if (this.getAttribute('href') !== '#') {
+                    e.preventDefault();
+                    const target = document.querySelector(this.getAttribute('href'));
+                    if (target) {
+                        target.scrollIntoView({
+                            behavior: 'smooth'
+                        });
+                    }
+                }
+            });
+        });
+        
+        // Keyboard shortcut hint
+        console.log('%cMiss Earthverse International AI - Ready to create queens!', 'color:#10b981; font-family:monospace');
+    </script>
+</body>
+</html>
